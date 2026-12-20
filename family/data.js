@@ -1,25 +1,20 @@
 // Family Training Hub 2026-2027 data. Public page: training plans only.
 (function () {
+  // Drill videos: only links verified working (Vimeo/YouTube oEmbed 200).
+  // Summers Method remote links were removed: they redirect to a member login.
   var V = {
-    jb: "https://d1ihz28dxfrio9.cloudfront.net/medias/d708892fdbca9e64efc692534ac02986.mp4",
+    jb: "https://www.youtube.com/watch?v=DadrSfSb9fw",
     ww: "https://vimeo.com/343770366",
-    rev: "https://d1ihz28dxfrio9.cloudfront.net/medias/5a219e99a1a6432f7f31444a6f3626ce.mp4",
-    pivot: "https://d1ihz28dxfrio9.cloudfront.net/medias/5a3688ec8bf89ac505ef64e8641b6a0b.mp4",
+    rev: "https://www.youtube.com/watch?v=ra0fSlXTNmM",
+    pivot: "https://www.youtube.com/watch?v=WPOU8wji3FE",
     er: "https://vimeo.com/458247334/b8c81e182f",
-    rollin: "https://d1ihz28dxfrio9.cloudfront.net/medias/2f732a0eb77a38ea068ed54ac76cb382.mp4",
+    rollin: "https://www.youtube.com/watch?v=d7HR-TgRp9E",
     wgs: "https://vimeo.com/457008259",
-    line: "https://remote.summersmethod.com/exercises/line-hops-thomas_sum786361/",
-    slam: "https://remote.summersmethod.com/exercises/kneeling-3-way-med-ball-slam/",
-    piston: "https://remote.summersmethod.com/exercises/med-ball-piston-press/",
-    build60: "https://remote.summersmethod.com/exercises/60-yard-build-up-sprint/",
-    pallof: "https://remote.summersmethod.com/exercises/crossover-banded-palloff-press/",
-    pitchrow: "https://remote.summersmethod.com/exercises/pitcher-row/",
-    pogos: "https://remote.summersmethod.com/exercises/dumbbell-pogos/",
-    slline: "https://remote.summersmethod.com/exercises/single-leg-line-hops-c6bd34eb-a4b4-40ba-8820-37cec58c01ce/",
-    rfe: "https://remote.summersmethod.com/exercises/rear-foot-elevated-hurdle-hops/",
-    ohtoss: "https://remote.summersmethod.com/exercises/over-head-med-ball-toss-for-height/",
+    slam: "https://player.vimeo.com/video/810918674",
+    ohtoss: "https://player.vimeo.com/video/641277377",
     tib: "https://vimeo.com/291190607",
-    catch90: "https://remote.summersmethod.com/exercises/light-catch-out-to-90-feet/"
+    pallof: "https://www.youtube.com/watch?v=HlAkcOtwqRk",
+    hurdle: "https://vimeo.com/644930648/cf4757bf3e"
   };
 
   function e(lead, title, detail, video) { return { lead: lead, title: title, detail: detail || "", video: video || "" }; }
@@ -201,7 +196,7 @@
       days: [
         { id: "mon", title: "Mon · Lower eccentric & force absorption", items: [
           e("2 × 10", "World's Greatest Stretch", "Pair with 90/90 floss and hip airplanes (2 × 10)", V.wgs),
-          e("2 × 10 s", "Line Hops & Single-Leg Line Hops", "Quick elastic contacts; keep volume crisp for knee", V.line),
+          e("2 × 10 s", "Line Hops & Single-Leg Line Hops", "Quick elastic contacts; keep volume crisp for knee"),
           e("1 × 10", "Depth Drop Landing on 2", "Stick each landing softly; use a low box while knee is on monitor"),
           e("5 × 5/side", "Eccentric Split Squat + Copenhagen", "Controlled lower; pair Copenhagen (3 × 10/side) on last 3 sets"),
           e("3 × 8", "Goblet Squat + Nordic Curl", "Finish with Glute Bridge Cross Connect (3 × 30 s/side); swap Goblet to DB RDL if knee aches")
@@ -228,7 +223,7 @@
              : e("Thu", "Med ball rotational scoop or side toss (3 × 5/side)", "Max-intent hip turn into the throw; same rotational work without VertiMax")
         ]},
         { id: "fri", title: "Fri · Full-body strength & exit velo contrast", items: [
-          e("Fri", "Trap Bar Deadlift (4 × 4) + Med Ball Piston Press", "Save 2 reps in the tank; add Pitcher Row (3 × 10) and 2–3 60-yd build-ups", V.piston),
+          e("Fri", "Trap Bar Deadlift (4 × 4) + Med Ball Piston Press", "Save 2 reps in the tank; add Pitcher Row (3 × 10) and 2–3 60-yd build-ups"),
           vm ? e("Fri", "VertiMax contrast: DB RDL or landmine press → rotational turn → bat swing (through 1/8)", "3 rounds: 4 fast reps of the lift, 4 resisted turns each side, then 3 unloaded swings. Low-impact knee load")
              : e("Fri", "Med ball contrast: DB RDL or landmine press → rotational med ball throw → bat swing", "3 rounds: 4 fast reps of the lift, 4 med ball throws each side, then 3 unloaded swings. Low-impact knee load")
         ]}
@@ -253,7 +248,7 @@
     },
     days: [
       { id: "mon", title: "Mon · In-Season Full Body Cluster", items: [
-        e("3 × 15 s", "Med Ball Piston Press + KB Swings (3 × 10)", "Fast primer after 90/90 floss and World's Greatest Stretch", V.piston),
+        e("3 × 15 s", "Med Ball Piston Press + KB Swings (3 × 10)", "Fast primer after 90/90 floss and World's Greatest Stretch"),
         e("4 × 4", "Trap Bar Deadlift", "Move it clean—leave 2 reps in the tank every set"),
         e("4 × 3", "Reverse Band Jump + Penultimate Box Jump (4 × 2)", "Keep landings soft; trim jumps if knee feels heavy. If the knee is cranky, swap to band-resisted starts (4 × 10 yd, light)"),
         e("3 × 4/side", "Med ball rotational throws after DB Bench", "Fast hip-to-hand throw; keeps rotational power without extra throwing"),
@@ -261,7 +256,7 @@
         e("3 × 6", "Nordic Curl + Couch Stretch", "Hamstring armor and hip flexor length before weekend games")
       ]},
       { id: "wedthu", title: "Wed–Thu · Micro-speed & travel recovery", items: [
-        e("Wed", "60-Yard Build-Up Sprints (2–3 reps)", "90% smooth speed to keep sprint mechanics sharp without fatigue", V.build60),
+        e("Wed", "60-Yard Build-Up Sprints (2–3 reps)", "90% smooth speed to keep sprint mechanics sharp without fatigue"),
         e("Wed", "Band-resisted 10–15 yd starts (3 × 1) → unloaded start (2 × 1)", "Light band tension; contrast keeps first-step speed sharp before the weekend series"),
         e("Wed", "Crossover Banded Pallof Press (3 × 10/side)", "Rotational core maintenance + Pitcher Row (3 × 10)", V.pallof),
         e("Thu", "Jaeger Band Series + Reverse Throws", "Keep the arm fresh on travel days; no heavy lower lifting", V.jb)
@@ -288,7 +283,7 @@
       { id: "mon", title: "Mon · Conference maintenance lift (35 min)", items: [
         e("3 × 4", "Trap Bar Deadlift", "Bar speed first—leave 2–3 reps in reserve before Tue game"),
         e("3 × 6", "DB Bench Press + Neutral Pull-Ups", "Maintain upper strength without soreness"),
-        e("3 × 8", "Pitcher Row", "Posterior shoulder durability", V.pitchrow),
+        e("3 × 8", "Pitcher Row", "Posterior shoulder durability"),
         e("3 × 10/side", "Crossover Banded Pallof Press", "Fast, clean trunk stability", V.pallof),
         e("2 × 3/side", "Med ball rotational throws (light)", "Low volume, crisp intent only; no jumping volume before the Tue game")
       ]},
@@ -347,7 +342,7 @@
       },
       days: [
         { id: "mon", title: vm ? "Mon · VertiMax Micro-Bounce Primer (25–30 min, 1/4 only)" : "Mon · Micro-Bounce Primer (25–30 min, from 1/11)", items: [
-          e("2 × 15 s", "Dumbbell Pogos", "Light DBs or bodyweight; stiff ankles, fast floor contact", V.pogos),
+          e("2 × 15 s", "Dumbbell Pogos", "Light DBs or bodyweight; stiff ankles, fast floor contact"),
           vm ? e("3 × 3", "Contrast: light fast trap bar jump → VertiMax waist-belt jump → rim touch", "1 round = 3 fast trap bar reps (30–40%), 3 resisted VertiMax jumps, 1 unloaded max-intent rim touch; 2 min rest")
              : e("3 × 3", "Contrast: light fast trap bar jump → box jump → rim touch", "1 round = 3 fast trap bar reps (30–40%), 3 box jumps, 1 unloaded max-intent rim touch; 2 min rest"),
           vm ? e("3 × 10 yd", "VertiMax resisted first-step drives", "Light resistance, explode into the first steps; full walk-back rest")
@@ -356,8 +351,8 @@
           e("2 × 30 s", "Isometric Split Squat Hold", "Calms patellar tendons before Tuesday's game")
         ]},
         { id: "wed", title: vm ? "Wed · VertiMax Main Dunking Power Session (35–40 min, 1/6 only)" : "Wed · Main Dunking Power Session (35–40 min, from 1/13)", items: [
-          e("2 × 10 s", "Single-Leg Line Hops", "Reactive foot stiffness and quick spring", V.slline),
-          e("3 × 4", "Rear-Foot Elevated Hurdle Hops", "Low hurdle, instant bounce off the floor", V.rfe),
+          e("2 × 10 s", "Single-Leg Line Hops", "Reactive foot stiffness and quick spring"),
+          e("3 × 4", "Rear-Foot Elevated Hurdle Hops", "Low hurdle, instant bounce off the floor", V.hurdle),
           vm ? e("3 × 3", "VertiMax waist-belt vertical jumps", "Light-to-moderate resistance, jump straight up and land soft")
              : e("3 × 3", "Countermovement vertical jumps or box jumps", "Bodyweight, jump straight up and land soft; step down off the box"),
           vm ? e("3 × 2/side", "VertiMax 1-step and 2-step approach jumps", "Resisted approach into a max jump; full rest between reps")
@@ -396,8 +391,8 @@
     days: [
       { id: "blocks", title: "Key baseball transition blocks", items: [
         e("Arm care", "Jaeger Band Series + Wrist Weights", "Mandatory before every throwing session as arm volume ramps up", V.jb),
-        e("Throwing", "Light Catch to 90 ft + Reverse Throws", "Pair with Pivot Pickoffs and Roll-In Throws twice weekly", V.catch90),
-        e("Speed", "A/B Skips + Half-Kneeling Starts + 60-Yd Build-Ups", "Converts vertical basketball spring into horizontal base-running speed", V.build60),
+        e("Throwing", "Light Catch to 90 ft + Reverse Throws", "Pair with Pivot Pickoffs and Roll-In Throws twice weekly"),
+        e("Speed", "A/B Skips + Half-Kneeling Starts + 60-Yd Build-Ups", "Converts vertical basketball spring into horizontal base-running speed"),
         e("Tue", "Band-resisted 10-yd base-stealing starts (4 × 1) → unloaded start (2 × 1)", "Partner-held band, light tension; crossover or lead-step start toward first base, full rest"),
         e("Fri", "Band-resisted infield first-step bursts (3 × 2, left and right)", "Band at the waist, react and break to a side; low volume so his bounce stays"),
         e("Rotation", "Kneeling 3-Way Slam + Med Ball Piston Press", "Builds rotational power for exit velocity alongside fast Trap Bar DL (4 × 4)", V.slam),
